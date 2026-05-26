@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "sessionspdate",
+        "uuid": 1166240,
+        "checksum": "va305d"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
